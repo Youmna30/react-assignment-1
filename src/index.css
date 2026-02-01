@@ -1,0 +1,14 @@
+.line {
+    height: 4px;
+    width: 80px;
+}
+.bg-default{
+    background-color: #1abc9c;
+    padding-block: 10rem;
+}
+.header h2{
+    color: rgb(44, 62, 80);
+}
+.header-line .line {
+    background-color: rgb(44, 62, 80) ;
+}

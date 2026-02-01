@@ -1,0 +1,17 @@
+
+.contact {
+    padding-top: 1.5rem;
+    padding-bottom: 10rem;
+}
+.btn-primary{
+background-color: #1abc9c;
+border-color: #1abc9c;
+}
+.btn-primary:hover,.btn-primary:active{
+background-color: #1abc9c !important;
+border-color: #1abc9c !important;
+}
+.form-control:focus {
+    border: none;
+    box-shadow: none;
+}
